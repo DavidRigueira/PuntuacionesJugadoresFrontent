@@ -2,8 +2,8 @@
   "name": "angular-puntuaciones",
   "version": "0.0.0",
   "dependencies": {
-    "@angular/animations": "~22.2.6",
-    "@angular/common": "~22.3.4",
+    "@angular/animations": "~22.3.4",
+    "@angular/common": "~22.2.5",
     "@angular/compiler": "~22.3.4",
     "@angular/core": "~22.3.4",
     "@angular/forms": "~22.3.0",
